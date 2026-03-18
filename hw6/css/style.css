@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d0f1c;
+    color: white;
+    line-height: 1.6;
+}
+
+/* element selector */
+h1, h2, h3 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 1px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+img {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin-top: 20px;
+    border-radius: 6px;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* class selector */
+.topbar {
+    background-color: rgba(36, 53, 122, 0.95);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 2rem;
+    color: white;
+}
+
+.navbar {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.nav-list a {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 1.2rem;
+}
+
+.nav-list a:hover {
+    color: #c9d6ff;
+}
+
+.profile-icon {
+    font-size: 2rem;
+}
+
+.hero {
+    background-image: url("../images/eva00.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 600px;
+}
+
+.overlay {
+    background-color: rgba(9, 22, 80, 0.45);
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    width: 85%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 5rem;
+    margin-bottom: 10px;
+}
+
+.hero-content hr {
+    width: 460px;
+    max-width: 100%;
+    border: 2px solid white;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    max-width: 700px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.content-section {
+    padding: 70px 0;
+    background-color: #10162d;
+}
+
+.alt-section {
+    background-color: #1b2550;
+}
+
+.content-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 18px;
+}
+
+.content-section h3 {
+    margin-top: 20px;
+    margin-bottom: 14px;
+    font-size: 1.5rem;
+}
+
+.content-section p {
+    max-width: 850px;
+    margin-bottom: 14px;
+}
+
+.content-section ul,
+.content-section ol {
+    margin-left: 22px;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+    background-color: #0f1739;
+}
+
+th, td {
+    border: 1px solid #7f8edb;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #2d3c85;
+}
+
+.contact-form {
+    margin-top: 24px;
+    max-width: 700px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px;
+    border: 1px solid #7f8edb;
+    background-color: #111935;
+    color: white;
+    border-radius: 4px;
+}
+
+.checkbox-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.submit-btn {
+    background-color: #ffffff;
+    color: #1d2d6b;
+    border: none;
+    padding: 12px 22px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.submit-btn:hover {
+    background-color: #dfe6ff;
+}
+
+.footer {
+    background-color: #2f418b;
+    padding: 25px 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.footer-links a:hover {
+    color: #dfe6ff;
+}
+
+/* ID selector example */
+#pilots {
+    border-top: 3px solid #ffffff;
+}
+
+@media (max-width: 768px) {
+    .topbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .nav-list {
+        justify-content: center;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+    }
+}

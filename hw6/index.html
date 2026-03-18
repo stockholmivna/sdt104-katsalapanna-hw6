@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evangelion System</title>
+
+    <!-- external CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- internal CSS -->
+    <style>
+        .mission-alert {
+            border: 2px solid #ffffff;
+            background-color: rgba(255, 255, 255, 0.08);
+            padding: 14px;
+            margin-top: 20px;
+        }
+
+        #priority-text {
+            color: #ffd166;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="logo">EVANGELION</div>
+
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li><a href="#eva00">Eva-00</a></li>
+                <li><a href="#eva01">Eva-01</a></li>
+                <li><a href="#eva02">Eva-02</a></li>
+                <li><a href="#pilots">Pilots</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="overlay">
+                <div class="hero-content">
+                    <h1>EVANGELION SYSTEM</h1>
+                    <hr>
+                    <p>
+                        Three operational Evangelion units are currently deployed.
+                        Each unit has unique synchronization parameters and combat capabilities.
+                    </p>
+
+                    <!-- internal CSS -->
+                    <a href="#contact" class="hero-button" style="background-color: #ffffff; color: #1d2d6b; padding: 12px 22px; border-radius: 4px; display: inline-block; margin-top: 18px; font-weight: bold;">
+                        INITIATE CONTACT
+                    </a>
+
+                    <div class="mission-alert">
+                        <p id="priority-text">Priority level: high</p>
+                        <p>System access granted for HTML and CSS assignment demonstration.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="eva00" class="content-section">
+            <div class="container">
+                <h2>Eva-00</h2>
+                <p>
+                    Evangelion Unit-00 is the prototype unit. It is the first large-scale test of the Evangelion combat system.
+                </p>
+                <img src="images/eva00.jpg" alt="Eva Unit 00 operational display">
+            </div>
+        </section>
+
+        <section id="eva01" class="content-section alt-section">
+            <div class="container">
+                <h2>Eva-01</h2>
+                <p>
+                    Evangelion Unit-01 is the primary combat unit and one of the most powerful assets in the system.
+                </p>
+
+                <h3>Main characteristics</h3>
+                <ul>
+                    <li>High combat effectiveness</li>
+                    <li>Advanced synchronization potential</li>
+                    <li>Priority deployment status</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="eva02" class="content-section">
+            <div class="container">
+                <h2>Eva-02</h2>
+                <p>
+                    Evangelion Unit-02 is the first production model. It is optimized for stable real combat operations.
+                </p>
+
+                <h3>Deployment procedure</h3>
+                <ol>
+                    <li>Run system diagnostics</li>
+                    <li>Confirm pilot synchronization</li>
+                    <li>Open launch platform</li>
+                    <li>Deploy unit to mission zone</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="pilots" class="content-section alt-section">
+            <div class="container">
+                <h2>Pilot Data Table</h2>
+                <p>The table below demonstrates HTML table usage as required in the assignment.</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pilot</th>
+                            <th>Assigned Unit</th>
+                            <th>Status</th>
+                            <th>Sync Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Rei Ayanami</td>
+                            <td>Eva-00</td>
+                            <td>Active</td>
+                            <td>78%</td>
+                        </tr>
+                        <tr>
+                            <td>Shinji Ikari</td>
+                            <td>Eva-01</td>
+                            <td>Active</td>
+                            <td>91%</td>
+                        </tr>
+                        <tr>
+                            <td>Asuka Langley</td>
+                            <td>Eva-02</td>
+                            <td>Active</td>
+                            <td>84%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <div class="container">
+                <h2>Contact Form</h2>
+                <p>This form demonstrates required HTML form elements.</p>
+
+                <form action="#" method="post" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="unit">Select Unit</label>
+                        <select id="unit" name="unit">
+                            <option value="eva00">Eva-00</option>
+                            <option value="eva01">Eva-01</option>
+                            <option value="eva02">Eva-02</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Type your mission request"></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="agree" name="agree" required>
+                        <label for="agree">I confirm system authorization.</label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-links">
+            <a href="#contact">[ INITIATE CONTACT ]</a>
+            <a href="#eva00">[ ABOUT EVA PROGRAM ]</a>
+            <a href="#pilots">[ PILOTS ]</a>
+            <a href="#contact">[ FAQ ]</a>
+            <a href="https://github.com/" target="_blank">[ GITHUB ]</a>
+        </div>
+    </footer>
+
+</body>
+</html>
